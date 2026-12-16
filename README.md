@@ -1,6 +1,12 @@
+![Kastine Torch project banner](docs/presentation-banner.svg)
+
 # Kastine Torch
 
 Kastine Torch is a lightweight native Android flashlight app. It controls the rear LED through Android's Camera2 torch API; it does not capture photos or video.
+
+**Technology:** Kotlin • Android • Camera2.
+
+---
 
 ## Build the Android APK
 
